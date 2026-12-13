@@ -3,7 +3,7 @@
 
 package:
   name: r-gamlss
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a0b7cde5ca377d4725e5568e32944693b3c4bfd30214f1fe90e80395d5a95976
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
